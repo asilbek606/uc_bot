@@ -1,0 +1,5 @@
+# config.py
+BOT_TOKEN = "8408710533:AAEOc7sevx7dq04zd1W-UgGNfc-499hmHyY"
+ADMIN_ID = 8262224125
+ADMIN_LINK = "https://t.me/aliy_admin_2"
+CARD_NUMBER = "8600 0000 0000 0000"
